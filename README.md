@@ -8,7 +8,7 @@ používateľ nakreslí znak do mriežky 10×10 aktívnych bodov a natrénovaná
 neurónová sieť sa ho pokúsi rozpoznať. Sieť sa učí sama z tréningových vzorov
 (backpropagation) a program zvláda aj neúplné či mierne skreslené vzory.
 
-![Screenshot aplikácie RecogNum](docs/screenshot.png)
+![Screenshot aplikácie RecogNum](/screenshot.png)
 
 ---
 
